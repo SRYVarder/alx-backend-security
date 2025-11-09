@@ -77,8 +77,12 @@ CELERY_BROKER_URL = os.environ.get('REDIS_URL', 'redis://localhost:6379/0')
 CELERY_RESULT_BACKEND = os.environ.get('REDIS_URL', 'redis://localhost:6379/0')
 CELERY_BEAT_SCHEDULER = 'django_celery_beat.schedulers:DatabaseScheduler'
 
-# Rate limit default settings (used by django-ratelimit)
-RATELIMIT_USE_CACHE = 'default'
+# Rate limit settings
+RATE_LIMITS = {
+    'authenticated': '10/m',
+    'anonymous': '5/m',
+}
+
 
 # IP geolocation API key (optional)
 IP_GEOLOCATION_API_KEY = os.environ.get('IP_GEOLOCATION_API_KEY', '')
