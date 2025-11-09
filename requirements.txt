@@ -1,0 +1,11 @@
+Django>=4.2
+celery>=5.3
+django-celery-beat>=2.3
+django-ratelimit>=3.0
+django-ipware>=4.0
+requests>=2.0
+redis>=4.0
+# Optional: django-ipgeolocation or geoip2 if you prefer local DB geo lookups
+# django-ipgeolocation
+# geoip2
+scikit-learn>=1.0
